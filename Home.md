@@ -15,4 +15,4 @@ O projeto é uma atualização da plataforma [ASES](web.governoeletronico.gov.br
 1. Heuristic Evaluation
 2. User Research
 3. Low-fidelity Prototype
-4. High-fidelity Prototype
+4. [High-fidelity Prototype](https://github.com/williamoliveirasilva/PlataformaDeVerificacaoDeAcessibilidadeWEB/wiki/High-Fidelity-Prototype)
