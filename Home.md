@@ -1,7 +1,7 @@
-# Heuristic Evaluation
+## Heuristic Evaluation
 
-# User Research
+## User Research
 
-# Low-fidelity Prototype
+## Low-fidelity Prototype
 
-# High-fidelity Prototype
+## High-fidelity Prototype
