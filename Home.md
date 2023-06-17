@@ -10,9 +10,10 @@ O projeto é uma atualização da plataforma [ASES](web.governoeletronico.gov.br
 **Usuário comum (Pessoa física):** Pessoas com conhecimento técnico mínimo ou nenhum, interessados em saber quais sites tem melhor acessibilidade disponível para navegação.
 
 **ONGs, Instituições de Ensino:** Conhecimento técnico mínimo ou nenhum. Usariam a plataforma para decidir quais sites melhor se adequam para atender seus participantes/voluntários ou estudantes/funcionários.
-## Heuristic Evaluation
 
 # Etapas do Projeto
+## Heuristic Evaluation
+
 ## User Research
 
 ## Low-fidelity Prototype
