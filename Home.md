@@ -12,10 +12,7 @@ O projeto é uma atualização da plataforma [ASES](web.governoeletronico.gov.br
 **ONGs, Instituições de Ensino:** Conhecimento técnico mínimo ou nenhum. Usariam a plataforma para decidir quais sites melhor se adequam para atender seus participantes/voluntários ou estudantes/funcionários.
 
 # Etapas do Projeto
-## Heuristic Evaluation
-
-## User Research
-
-## Low-fidelity Prototype
-
-## High-fidelity Prototype
+1. Heuristic Evaluation
+2. User Research
+3. Low-fidelity Prototype
+4. High-fidelity Prototype
